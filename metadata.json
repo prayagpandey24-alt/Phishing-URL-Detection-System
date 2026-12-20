@@ -1,0 +1,6 @@
+{
+  "name": "Phishing URL Detection System",
+  "description": "Machine learning-powered URL security scanner, risk analyzer, and scan history dashboard built to identify safe, suspicious, and phishing URLs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
